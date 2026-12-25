@@ -1,0 +1,7 @@
+/.vccode
+/node_module_
+./dis
+
+*.env
+.env
+.env.*
